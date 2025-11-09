@@ -1,73 +1,4 @@
-🧱 Structure du projet Laravel + Inertia + React
-laravel_inertia_react/
-│
-├── app/
-│   ├── Http/
-│   │   ├── Controllers/
-│   │   │   ├── Auth/
-│   │   │   │   ├── LoginController.php
-│   │   │   │   ├── RegisterController.php
-│   │   │   │   └── LogoutController.php
-│   │   │   └── ProductController.php
-│   │   │
-│   │   ├── Middleware/
-│   │      └── HandleInertiaRequests.php
-│   │   
-│   │
-│   ├── Models/
-│      ├── User.php
-│      └── Product.php
-│   
-│
-├── bootstrap/
-│   └── app.php
-│
-├── config/
-│   ├── app.php
-│   ├── database.php
-│   └── inertia.php
-│
-├── database/
-│   ├── migrations/
-│   │   ├── 2014_10_12_000000_create_users_table.php
-│   │   ├── 2014_10_12_100000_create_password_reset_tokens_table.php
-│   │   ├── 2025_10_13_000001_create_products_table.php
-│   │
-│   ├── seeders/
-│   │   ├── DatabaseSeeder.php
-│   │   └── ProductSeeder.php
-│   │
-│   └── factories/
-│       ├── ProductFactory.php
-│
-├── public/
-│   └── index.php
-│
-├── resources/
-│   ├── views/
-│   │   └── app.blade.php              ← Layout principal Inertia
-│   │
-│   └── js/
-│       ├── app.jsx                    ← Point d’entrée React
-│       ├── Pages/
-│       │   ├── Auth/
-│       │   │   ├── Login.jsx
-│       │   │   └── Register.jsx
-│       │   │
-│       │   ├── Products/
-│       │   │   ├── Index.jsx          ← liste produits
-│       │   │   ├── Create.jsx         ← ajouter produit
-│       │   │   └── Edit.jsx           ← modifier produit
-│       │   │
-│       │   └── Dashboard.jsx          ← page d’accueil après login
-│       │
-│       └── Components/
-│           ├── Navbar.jsx
-│           └── ProductCard.jsx
-│
-├── routes/
-│   └── web.php
-
+🧱 projet authentification-Laravel-React-Inertia.js
 
 
 🚀 1. إنشاء المشروع من الصفر
@@ -201,12 +132,6 @@ php artisan make:controller AuthController
 php artisan make:controller Auth/LoginController
 php artisan make:controller Auth/RegisterController
 php artisan make:controller Auth/LogoutController
-
-php artisan make:controller ProductController
-php artisan make:model Product -m
-php artisan make:seeder ProductSeeder
-php artisan make:factory ProductFactory 
-php artisan db:seed --class=ProductSeeder
 
 php artisan migrate
 
